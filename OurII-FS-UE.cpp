@@ -1,4 +1,5 @@
-//Our-Scheme-v3-FS-Xinlong
+//Our protocol II without MAC Failure
+
 
 #include "crypto/cryptlib.h"
 #include "crypto/eccrypto.h"
