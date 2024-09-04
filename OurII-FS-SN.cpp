@@ -1,4 +1,4 @@
-//Our-Scheme-v3-FS-Xinlong
+//Our protocol II without MAC Failure
 
 
 #include "httplib/httplib.h"
