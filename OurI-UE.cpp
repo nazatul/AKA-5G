@@ -1,3 +1,6 @@
+//Our protocol I without MAC Failure
+
+
 #include "crypto/cryptlib.h"
 #include "crypto/eccrypto.h"
 #include "crypto/osrng.h"
