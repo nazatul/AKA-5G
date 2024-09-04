@@ -1,4 +1,4 @@
-//5G-AKA-Prime
+//5G-AKA' without SQN and MAC Failure
 
 #include "httplib/httplib.h"
 #include "crypto/cryptlib.h"
