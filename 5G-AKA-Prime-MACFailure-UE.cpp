@@ -1,4 +1,4 @@
-//5G-AKA-Prime
+//5G-AKA' with MAC Failure
 
 #include "crypto/cryptlib.h"
 #include "crypto/eccrypto.h"
