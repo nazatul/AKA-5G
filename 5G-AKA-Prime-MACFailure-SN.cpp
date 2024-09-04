@@ -1,4 +1,4 @@
-//5G-AKA-Prime
+//5G-AKA' with MAC Failure
 
 #include "httplib/httplib.h"
 #include "crypto/cryptlib.h"
