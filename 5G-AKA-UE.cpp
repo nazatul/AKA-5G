@@ -1,4 +1,4 @@
-//5G-AKA
+//5G-AKA without SQN and MAC Failure
 
 #include "crypto/cryptlib.h"
 #include "crypto/eccrypto.h"
