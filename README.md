@@ -3,24 +3,22 @@
 You might need `Developer Command Prompt for VS` to run the `cl` command.
 
 # Subscriber
-'cl .\subscriber5.cpp .\cryptlib.lib`
+`cl .\OurI-UE.cpp .\cryptlib.lib`
 
 # Home Network
-
-cl .\homenetwork5.cpp .\cryptlib.lib
+`cl .\OurI-HN.cpp .\cryptlib.lib`
 
 # Service Network
+`cl .\OurI-SN.cpp .\cryptlib.lib`
 
-cl .\servicenetwork5.cpp .\cryptlib.lib
-Run
-
+# Run
 Start Home Network first, then Service Network, then Subscriber in different terminals.
-Home Network
 
-.\homenetwork5.exe
-Service Network
+## Home Network
+`.\OurI-HN.exe`
 
-.\servicenetwork5.exe
-Subscriber
+## Service Network
+`.\OurI-SN.exe`
 
-.\subscriber5.exe
+## Subscriber
+`.\OurI-UE.exe`
